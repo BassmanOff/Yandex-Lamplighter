@@ -5,6 +5,9 @@
 ![Language](https://img.shields.io/badge/Language-Objective--C-blue)
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen)
 
+[![Скачать](https://img.shields.io/github/v/release/BassmanOff/Yandex-Lamplighter?style=for-the-badge&logo=apple&logoColor=black&label=%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C&color=ffcc00)](https://github.com/BassmanOff/Yandex-Lamplighter/releases/latest)
+[![Скачиваний](https://img.shields.io/github/downloads/BassmanOff/Yandex-Lamplighter/total?style=for-the-badge&label=%D0%A1%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9&color=222222)](https://github.com/BassmanOff/Yandex-Lamplighter/releases)
+
 **Вернём музыке её звучание.**
 
 Yandex Lamplighter — твик для Яндекс Музыки на iOS, который возвращает удалённые и скрытые треки, а также возвращает нецензуренные версии треков
